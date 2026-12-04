@@ -1,0 +1,26 @@
+year,transaction_type,transaction_count
+2018,Financial Services,20384145
+2018,Merchant payments,112656898
+2018,Others,24575693
+2018,Peer-to-peer payments,523796208
+2018,Recharge & bill payments,398789466
+2019,Financial Services,12624867
+2019,Merchant payments,1149862129
+2019,Others,46571025
+2019,Peer-to-peer payments,1954956507
+2019,Recharge & bill payments,915812687
+2020,Financial Services,8514716
+2020,Merchant payments,2729138477
+2020,Others,28904189
+2020,Peer-to-peer payments,3491324361
+2020,Recharge & bill payments,1716092998
+2021,Financial Services,13726318
+2021,Merchant payments,8436879039
+2021,Others,46034148
+2021,Peer-to-peer payments,8123977694
+2021,Recharge & bill payments,2667812021
+2022,Financial Services,15890732
+2022,Merchant payments,20697814959
+2022,Others,47652925
+2022,Peer-to-peer payments,14997309061
+2022,Recharge & bill payments,3542626057

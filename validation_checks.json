@@ -1,0 +1,16 @@
+{
+  "agg_vs_map_txn_count_equal": true,
+  "agg_vs_map_txn_amount_max_rel_diff": 5.888114068352405e-14,
+  "agg_user_vs_map_user_equal_on_common_periods": true,
+  "periods_missing_in_aggregated_user": [
+    "2022-Q2",
+    "2022-Q3",
+    "2022-Q4"
+  ],
+  "top_txn_rows_unmatched_to_map": 0,
+  "top_txn_value_mismatch": 0,
+  "top_user_rows_unmatched_to_map": 0,
+  "top_user_value_mismatch": 0,
+  "registered_users_monotonic_non_decreasing": true,
+  "map_user_rows_without_map_txn": 4
+}

@@ -1,0 +1,21 @@
+{
+  "period_covered": "2018-Q1 to 2022-Q4",
+  "total_transaction_count": 71723727320,
+  "total_transaction_amount_inr": 121405928105735.48,
+  "average_transaction_value_inr": 1692.6884957341267,
+  "total_registered_users_latest_quarter": 433946553,
+  "latest_quarter": "2022-Q4",
+  "yoy_transaction_count_latest_full_year_pct": 103.75580243335128,
+  "yoy_transaction_amount_latest_full_year_pct": 85.74782720734251,
+  "yoy_registered_users_latest_full_year_pct": 23.575073821991843,
+  "qoq_transaction_count_latest_pct": 14.090180986445876,
+  "qoq_transaction_amount_latest_pct": 13.89277970942282,
+  "qoq_registered_users_latest_pct": 4.736155400639475,
+  "cagr_years": "2018-2022 (4 compounding periods, full calendar years)",
+  "cagr_transaction_count_pct": 145.5983395280523,
+  "cagr_transaction_amount_pct": 150.84948460472697,
+  "cagr_registered_users_year_end_pct": 43.52610282192515,
+  "top_state_by_count": "Maharashtra",
+  "top_state_by_amount": "Telangana",
+  "latest_txn_per_registered_user_per_quarter": 27.7250674370491
+}
